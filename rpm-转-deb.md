@@ -1,4 +1,7 @@
-apt-get install alien
+apt-get install alien 
+
 alien  -k --scripts  filename.rpm
+
 dpkg  -i  filename.deb
+
 cd /opt/megaraid
